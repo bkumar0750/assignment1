@@ -101,3 +101,121 @@
 #====================================================================================================
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
+
+user_problem_statement: "Test the Axiom Trade Pulse token discovery table application - comprehensive UI and functionality testing"
+
+frontend:
+  - task: "Page Load & Initial Render"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/PulsePage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Initial testing required - verify page loads, header renders, three columns present, token cards display, bottom stats bar visible"
+
+  - task: "Token Card Components"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/TokenCard.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Need to verify token cards show image, name, ticker, market cap, volume, time indicators, percentage metrics with color coding, trust score progress bar, and 0.SOL button"
+
+  - task: "Interactive Elements"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/TokenCard.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Test tooltips on hover, popover on holder stats click, sort dropdown, P1/P2/P3 buttons, filter button dropdown"
+
+  - task: "Real-time Updates"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/PulsePage.jsx"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Verify price updates every 2 seconds, market cap changes, smooth transitions"
+
+  - task: "Header Navigation"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/components/Header.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Test search input functionality, Pulse highlighted in nav, Deposit button visible, SOL selector dropdown"
+
+  - task: "Bottom Stats Bar"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/PulsePage.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Verify PRESET 1 button, market statistics display, Connection is stable status"
+
+  - task: "Responsive Design"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/PulsePage.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Test desktop (1920x1080), tablet (768x1024), mobile (375x667) viewports, horizontal scrolling"
+
+  - task: "Visual Quality"
+    implemented: true
+    working: "NA"
+    file: "/app/frontend/src/pages/PulsePage.jsx"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: true
+    status_history:
+      - working: "NA"
+        agent: "testing"
+        comment: "Check dark theme (#0a0a0f background), spacing, alignment, hover states, smooth transitions"
+
+metadata:
+  created_by: "testing_agent"
+  version: "1.0"
+  test_sequence: 1
+
+test_plan:
+  current_focus:
+    - "Page Load & Initial Render"
+    - "Token Card Components"
+    - "Interactive Elements"
+    - "Real-time Updates"
+  stuck_tasks: []
+  test_all: true
+  test_priority: "high_first"
+
+agent_communication:
+  - agent: "testing"
+    message: "Starting comprehensive testing of Axiom Trade Pulse application. Will test all components systematically starting with high priority items."
